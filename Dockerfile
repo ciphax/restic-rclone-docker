@@ -3,7 +3,7 @@ FROM alpine:latest@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0
 ARG TARGETOS
 ARG TARGETARCH
 # renovate: datasource=github-releases depName=restic/restic extractVersion=v(?<version>.*)$
-ARG RESTIC_VERSION=0.19.1
+ARG RESTIC_VERSION=0.20.0
 # renovate: datasource=github-releases depName=rclone/rclone extractVersion=v(?<version>.*)$
 ARG RCLONE_VERSION=1.76.0
 
